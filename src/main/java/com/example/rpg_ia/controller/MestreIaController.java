@@ -15,10 +15,9 @@ public class MestreIaController {
     @PostMapping("/acao")
     public String receberAcao(@RequestBody AcaoRequest request) {
 
-        String contexto = "Mesa " + request.getMesaId();
-
         return mestreIaService.processarAcao(
-                contexto,
+                request.getMesaId(),
+                request.getPersonagemId(),
                 request.getAcao()
         );
     }
