@@ -1,23 +1,28 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
     <meta charset="UTF-8">
     <title>RPG IA — Mestre</title>
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
-<div class="chat-container">
-    <h2>🎲 Mestre IA</h2>
+    <div class="chat-container">
+        <h2>🎲 Mestre IA</h2>
 
-    <div id="chat" class="chat"></div>
+        <div id="chat" class="chat"></div>
 
-    <div class="input-area">
-        <input id="acaoInput" type="text" placeholder="Digite sua ação..." />
-        <button onclick="enviarAcao()">Enviar</button>
+        <div class="input-area">
+            <input id="acaoInput" type="text" placeholder="Digite sua ação..." />
+            <button onclick="enviarAcao()">Enviar</button>
+        </div>
     </div>
-</div>
 
-<script src="script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sockjs-client@1/dist/sockjs.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/stompjs@2.3.3/lib/stomp.min.js"></script>
+    <script src="script.js"></script>
 </body>
+
 </html>

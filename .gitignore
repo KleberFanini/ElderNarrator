@@ -4,3 +4,6 @@
 *.log
 *.env
 .DS_Store
+.env
+*.env
+application-local.properties
